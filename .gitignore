@@ -1,0 +1,6 @@
+.env
+*.sqlite
+*.sqlite-*
+vendor/
+.DS_Store
+deploy.sh
